@@ -1,0 +1,10 @@
+BattleCraft mod 24.12.26 PRE-ALPHA
+Update from 26.10.26. Packs and world unchanged. BattleCraft protocol 9 requires matching client and server updates.
+
+- In the main menu, the spectrum indicator merges into the player as it expands. During a match, the island uses the active HUD material.
+- The recommended dark glass and both clear glass presets have softer shadows, directional highlights and curved edges. Switches and sliders expand on press to reveal the track through a lens. Clear presets keep the background sharp.
+- The point editor shows the income source and rate. Economy settings and vehicle limits are available in the mode editor. Smaller teams get shorter travel cooldowns. The scoreboard shows the combined income bonus. Ties at the catch-up threshold no longer grant a bonus.
+- Players can earn bounties for ending kill streaks. Vehicle bundles must fit the remaining quota. Indexed vehicles still count after a restart even in unloaded chunks.
+- Reward and income items keep their custom data. Point settings and pending payouts reset between worlds. Disabling capture points also disables point protection.
+- Map storage separates worlds, servers and teams. Old local caches stay on disk. A new map may initially appear empty.
+- Wallets, shops and quarries retry failed saves. Added missing English and Russian translations.

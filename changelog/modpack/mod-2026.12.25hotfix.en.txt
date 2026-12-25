@@ -1,0 +1,8 @@
+BattleCraft mod 25.12.26hotfix PRE-ALPHA
+The modpacks and world are unchanged. BattleCraft still uses protocol 9. Update the mod on both the server and clients for the full parkour firing restriction.
+
+- In /bc, each navigation row keeps its background as the highlight moves to the next selection.
+- Dragging a tile bends text and icons on both sides of the rim in Liquid dimmed and both clear presets.
+- Gallery thumbnails and the large preview use the selected preset’s lens, blur and tint settings. HUD-only presets keep your current glass.
+- When the ParCool weapon restriction is on, weapons stay holstered until you let go. The server checks shots from TaCZ and SuperbWarfare.
+- The media island follows short lyric lines more smoothly and resets text scrolling when you seek.

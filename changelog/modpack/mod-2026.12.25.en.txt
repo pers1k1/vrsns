@@ -1,0 +1,8 @@
+BattleCraft mod 25.12.26 PRE-ALPHA
+Interface update for 24.12.26. The modpacks and world are unchanged. BattleCraft still uses protocol 9.
+
+- The background bends more visibly around compact HUD panels, including the island, scoreboard and notifications.
+- Liquid dimmed keeps the background frosted behind text and brings out more detail along the rim. Both clear presets keep the scene sharp across the panel.
+- The coordinate label refracts the minimap beneath it. Markers stay in place.
+- Slider thumbs and switches gradually turn transparent on press and ease back on release. The slider value follows the pointer immediately. Clicking the label leaves the thumb at rest.
+- The On and Off labels fade in sequence so they no longer overlap.

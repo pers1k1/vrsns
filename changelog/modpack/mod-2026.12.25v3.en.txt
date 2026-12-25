@@ -1,0 +1,5 @@
+BattleCraft mod 25.12.26v3 PRE-ALPHA
+The modpacks and world are unchanged. BattleCraft still uses protocol 9.
+
+- In /bc, the lens and highlights stay inside the dragged card. The outer halo is gone and nearby text stays in place.
+- Dragging a single card no longer adds a group selection outline or checkmark.
